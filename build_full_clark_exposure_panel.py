@@ -23,13 +23,13 @@ if not hasattr(scipy.optimize, "isotonic_regression"):
 from sportsdataverse.wnba import load_wnba_player_boxscore
 
 
-SEASONS = [2023, 2024, 2025]
+SEASONS = [2023, 2024, 2025, 2026]
 START_DATE = pd.Timestamp("2023-01-01")
-END_DATE = pd.Timestamp("2025-12-31")
+END_DATE = pd.Timestamp("2026-12-31")
 PROJECT_DIR = Path(__file__).resolve().parent
 OUTPUT_DIR = PROJECT_DIR / "outputs"
 CACHE_DIR = OUTPUT_DIR / "pageview_cache"
-CACHE_SUFFIX = "2022_2025"
+CACHE_SUFFIX = "2023_2026"
 HEADERS = {"User-Agent": "AppliedEconResearch/1.0 (WNBA player-day panel)"}
 PERFORMANCE_COLUMNS = [
     "minutes",
@@ -123,7 +123,17 @@ def fetch_player_pageviews(player_name, title):
         cached = pd.read_csv(cache_path, parse_dates=["date"])
         return player_name, title, cached, "cached"
 
-    start = START_DATE.strftime("%Y%m%d00")
+    legacy_cache_path = CACHE_DIR / f"{safe_slug(player_name)}_2022_2025.csv"
+    if legacy_cache_path.exists():
+        cached = pd.read_csv(legacy_cache_path, parse_dates=["date"])
+    else:
+        cached = pd.DataFrame(columns=["date", "pageviews"])
+
+    start = (
+        pd.Timestamp("2026-01-01").strftime("%Y%m%d00")
+        if not cached.empty
+        else START_DATE.strftime("%Y%m%d00")
+    )
     end = END_DATE.strftime("%Y%m%d00")
     encoded_title = quote(title.replace(" ", "_"), safe="_")
     time.sleep(1.0)
@@ -143,9 +153,14 @@ def fetch_player_pageviews(player_name, title):
         }
     )
     if not data.empty:
+        data = pd.concat([cached, data], ignore_index=True)
         data = data.sort_values("date").drop_duplicates("date").reset_index(drop=True)
         data.to_csv(cache_path, index=False)
-    return player_name, title, data, "downloaded" if not data.empty else "no_pageview_data"
+    elif not cached.empty:
+        cached.to_csv(cache_path, index=False)
+    else:
+        return player_name, title, data, "no_pageview_data"
+    return player_name, title, data if not data.empty else cached, "downloaded" if not data.empty else "cached"
 
 
 def load_boxscores():
@@ -169,7 +184,7 @@ def main():
         box["athlete_display_name"].str.fullmatch("Caitlin Clark", case=False, na=False)
     ]
     if clark_rows.empty:
-        raise ValueError("Caitlin Clark was not found in the 2023-2025 player box scores")
+        raise ValueError("Caitlin Clark was not found in the 2023-2026 player box scores")
 
     clark_games = set(clark_rows.loc[clark_rows["played"], "game_id"])
     clark_game_ids = set(clark_rows["game_id"])
@@ -225,9 +240,9 @@ def main():
                 print(f"Resolved pageviews for {completed}/{len(futures)} players", flush=True)
 
     titles = pd.DataFrame(title_rows)
-    titles.to_csv(OUTPUT_DIR / "wnba_player_wikipedia_articles_2023_2025.csv", index=False)
+    titles.to_csv(OUTPUT_DIR / "wnba_player_wikipedia_articles_2023_2026.csv", index=False)
     pd.DataFrame(errors, columns=["player_name", "error"]).to_csv(
-        OUTPUT_DIR / "wnba_pageview_request_errors_2023_2025.csv", index=False
+        OUTPUT_DIR / "wnba_pageview_request_errors_2023_2026.csv", index=False
     )
 
     pageview_frames = []
@@ -237,6 +252,13 @@ def main():
         pageview_frames.append(player_data)
     if pageview_frames:
         all_pageviews = pd.concat(pageview_frames, ignore_index=True)
+        all_pageviews["date"] = pd.to_datetime(all_pageviews["date"], errors="coerce").dt.normalize()
+        all_pageviews = all_pageviews.drop_duplicates(
+            ["athlete_display_name", "date"], keep="last"
+        )
+        player_box["game_date"] = pd.to_datetime(
+            player_box["game_date"], errors="coerce"
+        ).dt.normalize()
         panel = player_box.merge(
             all_pageviews,
             left_on=["athlete_display_name", "game_date"],
@@ -262,7 +284,7 @@ def main():
     output_columns = [column for column in requested_columns if column in panel.columns]
     panel = panel[output_columns].sort_values(["date", "game_id", "player_name"]).reset_index(drop=True)
 
-    panel_path = OUTPUT_DIR / "wnba_full_caitlin_exposure_panel_2023_2025.csv"
+    panel_path = OUTPUT_DIR / "wnba_full_caitlin_exposure_panel_2023_2026.csv"
     panel.to_csv(panel_path, index=False)
 
     summary = panel.groupby("caitlin_exposure").agg(
@@ -277,7 +299,7 @@ def main():
         mean_points=("points", "mean"),
         mean_minutes=("minutes", "mean"),
     ).reset_index()
-    summary.to_csv(OUTPUT_DIR / "wnba_full_caitlin_exposure_panel_summary_2023_2025.csv", index=False)
+    summary.to_csv(OUTPUT_DIR / "wnba_full_caitlin_exposure_panel_summary_2023_2026.csv", index=False)
 
     print(f"Box-score player-game rows: {len(panel):,}")
     print(f"Unique non-Clark players: {panel['player_name'].nunique():,}")
@@ -290,7 +312,7 @@ def main():
     print("\nExposure summary:")
     print(summary.to_string(index=False))
     print(f"\nSaved full panel: {panel_path}")
-    print(f"Saved summary: {OUTPUT_DIR / 'wnba_full_caitlin_exposure_panel_summary_2023_2025.csv'}")
+    print(f"Saved summary: {OUTPUT_DIR / 'wnba_full_caitlin_exposure_panel_summary_2023_2026.csv'}")
 
 
 if __name__ == "__main__":

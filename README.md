@@ -5,22 +5,22 @@ English Wikipedia pageviews to study exposure to Caitlin Clark.
 
 ## Main output
 
-The primary 2023-2025 deliverables are:
+The primary 2023-2026 deliverables are:
 
-- `outputs/wnba_full_caitlin_exposure_panel_2023_2025.csv`
-- `outputs/wnba_full_caitlin_exposure_panel_summary_2023_2025.csv`
-- `outputs/wnba_player_wikipedia_articles_2023_2025.csv`
-- `outputs/wnba_pageview_request_errors_2023_2025.csv`
+- `outputs/wnba_full_caitlin_exposure_panel_2023_2026.csv`
+- `outputs/wnba_full_caitlin_exposure_panel_summary_2023_2026.csv`
+- `outputs/wnba_player_wikipedia_articles_2023_2026.csv`
+- `outputs/wnba_pageview_request_errors_2023_2026.csv`
 
 The panel contains WNBA player-game observations, Caitlin Clark exposure
 indicators, performance fields, and daily Wikipedia pageviews.
 
 The 2023 season is the pre-Clark period. The panel uses player-game rows for
-2023-2025 and merges Wikipedia pageviews on player name and game date.
+2023-2026 and merges Wikipedia pageviews on player name and game date.
 
 ## Source layout
 
-- `build_full_clark_exposure_panel.py`: builds the full 2022-2025 exposure panel
+- `build_full_clark_exposure_panel.py`: builds the full 2023-2026 exposure panel
 - `main_pipeline.py`: runs the broader project pipeline
 - `clark_exposure_eda.py`: performs exposure-based exploratory analysis
 - `wnba_seasonality_clark.py`: analyzes seasonality and Clark exposure
