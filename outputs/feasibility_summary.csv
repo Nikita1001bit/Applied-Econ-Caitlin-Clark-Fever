@@ -1,0 +1,2 @@
+n_schedule_rows,n_box_rows,n_fever_games,n_clark_box_rows,n_boston_box_rows,n_clark_games_with_minutes,n_clark_games_played,n_boston_games_played,n_daily_pageviews,pageview_min,pageview_max,pageview_mean,same_day_non_missing,next_day_non_missing,two_day_non_missing,shared_game_coverage,fever_games_with_clark
+576,13069,95,88,97,56,56,97,640,118.0,44302.0,1237.6078125,95,95,95,95,55

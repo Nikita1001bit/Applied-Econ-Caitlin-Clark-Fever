@@ -1,0 +1,4 @@
+exposure,games,mean_same_day_pageviews,median_same_day_pageviews,mean_next_day_pageviews,median_next_day_pageviews
+Against Clark,3.0,21.666666666666668,6.0,12.666666666666666,10.0
+With Clark,11.0,58.90909090909091,38.0,65.45454545454545,30.0
+With minus against,,37.242424242424235,32.0,52.78787878787879,20.0
