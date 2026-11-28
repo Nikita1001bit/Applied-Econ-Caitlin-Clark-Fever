@@ -23,12 +23,13 @@ if not hasattr(scipy.optimize, "isotonic_regression"):
 from sportsdataverse.wnba import load_wnba_player_boxscore
 
 
-SEASONS = [2022, 2023, 2024, 2025]
-START_DATE = pd.Timestamp("2022-01-01")
+SEASONS = [2023, 2024, 2025]
+START_DATE = pd.Timestamp("2023-01-01")
 END_DATE = pd.Timestamp("2025-12-31")
 PROJECT_DIR = Path(__file__).resolve().parent
 OUTPUT_DIR = PROJECT_DIR / "outputs"
 CACHE_DIR = OUTPUT_DIR / "pageview_cache"
+CACHE_SUFFIX = "2022_2025"
 HEADERS = {"User-Agent": "AppliedEconResearch/1.0 (WNBA player-day panel)"}
 PERFORMANCE_COLUMNS = [
     "minutes",
@@ -117,7 +118,7 @@ def fetch_player_pageviews(player_name, title):
         return player_name, None, pd.DataFrame(columns=["date", "pageviews"]), "no_article"
 
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    cache_path = CACHE_DIR / f"{safe_slug(player_name)}_2022_2025.csv"
+    cache_path = CACHE_DIR / f"{safe_slug(player_name)}_{CACHE_SUFFIX}.csv"
     if cache_path.exists():
         cached = pd.read_csv(cache_path, parse_dates=["date"])
         return player_name, title, cached, "cached"
@@ -168,7 +169,7 @@ def main():
         box["athlete_display_name"].str.fullmatch("Caitlin Clark", case=False, na=False)
     ]
     if clark_rows.empty:
-        raise ValueError("Caitlin Clark was not found in the 2022-2025 player box scores")
+        raise ValueError("Caitlin Clark was not found in the 2023-2025 player box scores")
 
     clark_games = set(clark_rows.loc[clark_rows["played"], "game_id"])
     clark_game_ids = set(clark_rows["game_id"])
@@ -187,7 +188,7 @@ def main():
     errors = []
     cached_names = {
         name for name in player_names
-        if (CACHE_DIR / f"{safe_slug(name)}_2022_2025.csv").exists()
+        if (CACHE_DIR / f"{safe_slug(name)}_{CACHE_SUFFIX}.csv").exists()
     }
     uncached_names = [name for name in player_names if name not in cached_names]
     resolved_titles = {name: name for name in cached_names}
@@ -224,9 +225,9 @@ def main():
                 print(f"Resolved pageviews for {completed}/{len(futures)} players", flush=True)
 
     titles = pd.DataFrame(title_rows)
-    titles.to_csv(OUTPUT_DIR / "wnba_player_wikipedia_articles_2022_2025.csv", index=False)
+    titles.to_csv(OUTPUT_DIR / "wnba_player_wikipedia_articles_2023_2025.csv", index=False)
     pd.DataFrame(errors, columns=["player_name", "error"]).to_csv(
-        OUTPUT_DIR / "wnba_pageview_request_errors_2022_2025.csv", index=False
+        OUTPUT_DIR / "wnba_pageview_request_errors_2023_2025.csv", index=False
     )
 
     pageview_frames = []
@@ -261,7 +262,7 @@ def main():
     output_columns = [column for column in requested_columns if column in panel.columns]
     panel = panel[output_columns].sort_values(["date", "game_id", "player_name"]).reset_index(drop=True)
 
-    panel_path = OUTPUT_DIR / "wnba_full_caitlin_exposure_panel_2022_2025.csv"
+    panel_path = OUTPUT_DIR / "wnba_full_caitlin_exposure_panel_2023_2025.csv"
     panel.to_csv(panel_path, index=False)
 
     summary = panel.groupby("caitlin_exposure").agg(
@@ -276,7 +277,7 @@ def main():
         mean_points=("points", "mean"),
         mean_minutes=("minutes", "mean"),
     ).reset_index()
-    summary.to_csv(OUTPUT_DIR / "wnba_full_caitlin_exposure_panel_summary_2022_2025.csv", index=False)
+    summary.to_csv(OUTPUT_DIR / "wnba_full_caitlin_exposure_panel_summary_2023_2025.csv", index=False)
 
     print(f"Box-score player-game rows: {len(panel):,}")
     print(f"Unique non-Clark players: {panel['player_name'].nunique():,}")
@@ -289,7 +290,7 @@ def main():
     print("\nExposure summary:")
     print(summary.to_string(index=False))
     print(f"\nSaved full panel: {panel_path}")
-    print(f"Saved summary: {OUTPUT_DIR / 'wnba_full_caitlin_exposure_panel_summary_2022_2025.csv'}")
+    print(f"Saved summary: {OUTPUT_DIR / 'wnba_full_caitlin_exposure_panel_summary_2023_2025.csv'}")
 
 
 if __name__ == "__main__":
