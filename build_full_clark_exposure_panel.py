@@ -188,9 +188,7 @@ def main():
 
     clark_games = set(clark_rows.loc[clark_rows["played"], "game_id"])
     clark_game_ids = set(clark_rows["game_id"])
-    player_box = box[
-        ~box["athlete_display_name"].str.fullmatch("Caitlin Clark", case=False, na=False)
-    ].copy()
+    player_box = box.copy()
     player_box["same_game_as_clark"] = player_box["game_id"].isin(clark_game_ids)
     player_box["caitlin_played_in_game"] = player_box["game_id"].isin(clark_games)
     player_box["caitlin_exposure"] = np.where(
@@ -302,7 +300,7 @@ def main():
     summary.to_csv(OUTPUT_DIR / "wnba_full_caitlin_exposure_panel_summary_2023_2026.csv", index=False)
 
     print(f"Box-score player-game rows: {len(panel):,}")
-    print(f"Unique non-Clark players: {panel['player_name'].nunique():,}")
+    print(f"Unique players including Caitlin Clark: {panel['player_name'].nunique():,}")
     print(f"Unique games: {panel['game_id'].nunique():,}")
     print(f"Date range: {panel['date'].min().date()} to {panel['date'].max().date()}")
     print(f"Clark exposure games: {len(clark_games):,}")
