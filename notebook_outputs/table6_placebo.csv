@@ -1,0 +1,10 @@
+,Teammates,Opponents
+Actual effect (game day),0.412,0.303
+Placebo 1: day before,0.464 (p=0.17),0.039 (p=0.70)
+Placebo 2: fake game (one draw),0.016 (p=0.86),0.010 (p=0.92)
+200 draws: mean,0.007,0.006
+200 draws: SD,0.091,0.096
+200 draws: range,-0.25 to 0.23,-0.24 to 0.24
+200 draws: share p<0.10,11.5%,10.5%
+200 draws: share p<0.05,5.0%,5.0%
+Draws >= actual effect,0 of 200,0 of 200

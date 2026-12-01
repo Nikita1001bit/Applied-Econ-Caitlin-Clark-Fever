@@ -1,8 +1,28 @@
-.venv/
-.vscode/
+# Python
 __pycache__/
 *.py[cod]
-.pytest_cache/
+.venv/
+venv/
+env/
+
+# Jupyter
 .ipynb_checkpoints/
-*.log
+
+# Data build: downloaded caches and intermediate files (re-created by data_build/master_ds_cerator.py)
+data_build/outputs/pageview_cache/
+data_build/outputs/*.tmp.csv
+data_build/outputs/wnba_full_caitlin_exposure_panel_2023_2026.csv
+data_build/outputs/wnba_full_caitlin_exposure_panel_summary_2023_2026.csv
+data_build/outputs/wnba_player_wikipedia_articles_2023_2026.csv
+data_build/outputs/wnba_pageview_request_errors_2023_2026.csv
+
+# Secrets and local settings
 .env
+.env.*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

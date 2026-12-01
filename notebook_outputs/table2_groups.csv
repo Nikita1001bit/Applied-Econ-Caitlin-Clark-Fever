@@ -1,0 +1,7 @@
+group,Rows,Players,Mean_PV,Median_PV,Mean_log_PV,Minutes,Points
+"A Teammate, Clark played",1073,29,1272.64,304.0,5.5,19.36,8.01
+"B Teammate, Clark absent",509,22,750.98,243.0,5.29,21.29,8.85
+"C Opponent, Clark played",1116,236,1023.8,254.0,5.6,21.28,9.37
+"D Opponent, Clark absent",499,164,623.39,202.0,5.28,21.04,8.47
+"E1 Other game, same date",7191,277,459.73,143.0,5.02,21.13,8.76
+"E2 Other game, non-Fever date",10536,279,543.27,162.0,5.14,21.05,8.68

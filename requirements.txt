@@ -1,0 +1,14 @@
+# Analysis notebook (tested versions)
+pandas==3.0.5
+numpy==2.5.3
+matplotlib==3.11.2
+scipy==1.18.1
+pyfixest==0.70.0
+jupyter
+nbconvert==7.17.2
+ipykernel==7.4.0
+
+# Data build script (data_build/), only needed to rebuild the dataset
+requests==2.34.2
+pyarrow==26.0.1
+scikit-learn==1.9.1

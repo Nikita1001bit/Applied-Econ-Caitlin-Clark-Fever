@@ -1,0 +1,16 @@
+,Mean,SD,Median,Min,Max,N
+Game-day pageviews,584.56,1872.49,166.0,0.0,56436.0,20924
+Previous-day pageviews,644.4,2197.67,175.0,0.0,130734.0,20878
+Next-day pageviews,906.72,3078.5,264.0,0.0,130734.0,20895
+ln(1 + game-day pageviews),5.15,1.56,5.12,0.0,10.94,20924
+Teammate,0.08,0.26,0.0,0.0,1.0,20924
+Opponent,0.08,0.27,0.0,0.0,1.0,20924
+ClarkPlayed (date),0.35,0.48,0.0,0.0,1.0,20924
+Teammate x ClarkPlayed,0.05,0.22,0.0,0.0,1.0,20924
+Opponent x ClarkPlayed,0.05,0.22,0.0,0.0,1.0,20924
+Home,0.5,0.5,0.0,0.0,1.0,20924
+Playoff game,0.08,0.26,0.0,0.0,1.0,20924
+Minutes (players who played),21.1,10.33,22.0,1.0,53.0,17228
+Points (players who played),8.76,7.51,7.0,0.0,53.0,17228
+Rebounds (players who played),3.56,3.24,3.0,0.0,26.0,17228
+Assists (players who played),2.12,2.24,1.0,0.0,16.0,17228

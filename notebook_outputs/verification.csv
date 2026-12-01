@@ -1,0 +1,248 @@
+where,number,paper,notebook_raw,dec,notebook,status
+Sec 3,raw rows,27458.0,27458.0,0,27458.0,OK
+Sec 3,All-Star rows dropped,93.0,93.0,0,93.0,OK
+Sec 3,"rows dropped, missing pageviews",534.0,534.0,0,534.0,OK
+Sec 3,players with no article data,12.0,12.0,0,12.0,OK
+Table 1,player-game rows,20924.0,20924.0,0,20924.0,OK
+Table 1,players,292.0,292.0,0,292.0,OK
+Table 1,games,927.0,927.0,0,927.0,OK
+Table 1,game dates,343.0,343.0,0,343.0,OK
+Table 1,Fever games,142.0,142.0,0,142.0,OK
+Table 1,Clark played,98.0,98.0,0,98.0,OK
+Table 1,Clark absent,44.0,44.0,0,44.0,OK
+Table 1,absences in 2025,40.0,40.0,0,40.0,OK
+Table 1,box score lists Clark when absent,34.0,34.0,0,34.0,OK
+Table 1,teammates seen both ways,18.0,18.0,0,18.0,OK
+Table 1,opponents seen both ways,152.0,152.0,0,152.0,OK
+Table 1,2024 regular games,40.0,40.0,0,40.0,OK
+Table 1,2024 regular played,40.0,40.0,0,40.0,OK
+Table 1,2024 regular absent,0.0,0.0,0,0.0,OK
+Table 1,2024 playoffs games,2.0,2.0,0,2.0,OK
+Table 1,2024 playoffs played,2.0,2.0,0,2.0,OK
+Table 1,2024 playoffs absent,0.0,0.0,0,0.0,OK
+Table 1,2025 regular games,45.0,45.0,0,45.0,OK
+Table 1,2025 regular played,13.0,13.0,0,13.0,OK
+Table 1,2025 regular absent,32.0,32.0,0,32.0,OK
+Table 1,2025 playoffs games,8.0,8.0,0,8.0,OK
+Table 1,2025 playoffs played,0.0,0.0,0,0.0,OK
+Table 1,2025 playoffs absent,8.0,8.0,0,8.0,OK
+Table 1,2026 regular games,44.0,44.0,0,44.0,OK
+Table 1,2026 regular played,40.0,40.0,0,40.0,OK
+Table 1,2026 regular absent,4.0,4.0,0,4.0,OK
+Table 1,2026 playoffs games,3.0,3.0,0,3.0,OK
+Table 1,2026 playoffs played,3.0,3.0,0,3.0,OK
+Table 1,2026 playoffs absent,0.0,0.0,0,0.0,OK
+Sec 3,mean pageviews,585.0,585.0,0,585.0,OK
+Sec 3,median pageviews,166.0,166.0,0,166.0,OK
+Sec 3,max pageviews,56436.0,56436.0,0,56436.0,OK
+Table 2,group A rows,1073.0,1073.0,0,1073.0,OK
+Table 2,group A players,29.0,29.0,0,29.0,OK
+Table 2,group A mean PV,1273.0,1272.636533084809,0,1273.0,OK
+Table 2,group A median PV,304.0,304.0,0,304.0,OK
+Table 2,group A mean log PV,5.5,5.495796517162001,2,5.5,OK
+Table 2,group A minutes,19.4,19.36245572609209,1,19.4,OK
+Table 2,group A points,8.0,8.00942285041225,1,8.0,OK
+Table 2,group B rows,509.0,509.0,0,509.0,OK
+Table 2,group B players,22.0,22.0,0,22.0,OK
+Table 2,group B mean PV,751.0,750.9783889980354,0,751.0,OK
+Table 2,group B median PV,243.0,243.0,0,243.0,OK
+Table 2,group B mean log PV,5.29,5.292526302850692,2,5.29,OK
+Table 2,group B minutes,21.3,21.28674698795181,1,21.3,OK
+Table 2,group B points,8.8,8.848192771084337,1,8.8,OK
+Table 2,group C rows,1116.0,1116.0,0,1116.0,OK
+Table 2,group C players,236.0,236.0,0,236.0,OK
+Table 2,group C mean PV,1024.0,1023.8028673835125,0,1024.0,OK
+Table 2,group C median PV,254.0,254.0,0,254.0,OK
+Table 2,group C mean log PV,5.6,5.600347412410473,2,5.6,OK
+Table 2,group C minutes,21.3,21.279299014238774,1,21.3,OK
+Table 2,group C points,9.4,9.365426695842451,1,9.4,OK
+Table 2,group D rows,499.0,499.0,0,499.0,OK
+Table 2,group D players,164.0,164.0,0,164.0,OK
+Table 2,group D mean PV,623.0,623.3947895791583,0,623.0,OK
+Table 2,group D median PV,202.0,202.0,0,202.0,OK
+Table 2,group D mean log PV,5.28,5.2813316473944285,2,5.28,OK
+Table 2,group D minutes,21.0,21.041062801932366,1,21.0,OK
+Table 2,group D points,8.5,8.466346153846153,1,8.5,OK
+Table 2,group E1 rows,7191.0,7191.0,0,7191.0,OK
+Table 2,group E1 players,277.0,277.0,0,277.0,OK
+Table 2,group E1 mean PV,460.0,459.7348073981366,0,460.0,OK
+Table 2,group E1 median PV,143.0,143.0,0,143.0,OK
+Table 2,group E1 mean log PV,5.02,5.0236789681143685,2,5.02,OK
+Table 2,group E1 minutes,21.1,21.132018209408194,1,21.1,OK
+Table 2,group E1 points,8.8,8.75609756097561,1,8.8,OK
+Table 2,group E2 rows,10536.0,10536.0,0,10536.0,OK
+Table 2,group E2 players,279.0,279.0,0,279.0,OK
+Table 2,group E2 mean PV,543.0,543.2749620349279,0,543.0,OK
+Table 2,group E2 median PV,162.0,162.0,0,162.0,OK
+Table 2,group E2 mean log PV,5.14,5.138262277645414,2,5.14,OK
+Table 2,group E2 minutes,21.1,21.050250683682773,1,21.1,OK
+Table 2,group E2 points,8.7,8.681269913518435,1,8.7,OK
+Sec 3,"log gap, teammates",0.2,0.20327021431130898,2,0.2,OK
+Sec 3,"log gap, opponents",0.32,0.31901576501604456,2,0.32,OK
+Table 4,col (1) b_T,0.394,0.39351270626350676,3,0.394,OK
+Table 4,col (1) se_T,0.484,0.48420378923078927,3,0.484,OK
+Table 4,col (1) b_O,0.498,0.4980636015119789,3,0.498,OK
+Table 4,col (1) se_O,0.066,0.06610890159261822,3,0.066,OK
+Table 4,col (1) p b_T=b_O,0.834,0.8339170665588471,3,0.834,OK
+Table 4,col (1) p joint,0.0,6.535396547491338e-14,3,0.0,OK
+Table 4,col (1) N,20924.0,20924.0,0,20924.0,OK
+Table 4,col (1) R2,0.008,0.00783399549510888,3,0.008,OK
+Table 4,col (1) adj R2,0.008,0.0077391466824799915,3,0.008,OK
+Table 4,col (2) b_T,0.357,0.35720250685020977,3,0.357,OK
+Table 4,col (2) se_T,0.351,0.3509481619541323,3,0.351,OK
+Table 4,col (2) b_O,0.465,0.46537241717229405,3,0.465,OK
+Table 4,col (2) se_O,0.104,0.10397643119768445,3,0.104,OK
+Table 4,col (2) p b_T=b_O,0.766,0.7663761589966915,3,0.766,OK
+Table 4,col (2) p joint,0.0,2.8986147821605966e-05,3,0.0,OK
+Table 4,col (2) N,20924.0,20924.0,0,20924.0,OK
+Table 4,col (2) R2,0.015,0.015327902534354232,3,0.015,OK
+Table 4,col (2) adj R2,0.015,0.014998360333060456,3,0.015,OK
+Table 4,col (3) b_T,0.59,0.589847489776836,3,0.59,OK
+Table 4,col (3) se_T,0.341,0.34130218872402585,3,0.341,OK
+Table 4,col (3) b_O,0.448,0.4481698729011938,3,0.448,OK
+Table 4,col (3) se_O,0.084,0.08432487290333518,3,0.084,OK
+Table 4,col (3) p b_T=b_O,0.68,0.6797066922615596,3,0.68,OK
+Table 4,col (3) p joint,0.0,3.59787647406938e-07,3,0.0,OK
+Table 4,col (3) N,20919.0,20919.0,0,20919.0,OK
+Table 4,col (3) R2,0.74,0.7400345051815365,3,0.74,OK
+Table 4,col (3) adj R2,0.736,0.7363414196066609,3,0.736,OK
+Table 4,col (4) b_T,0.412,0.4121747027794811,3,0.412,OK
+Table 4,col (4) se_T,0.352,0.3518040342612054,3,0.352,OK
+Table 4,col (4) b_O,0.303,0.30349072467154864,3,0.303,OK
+Table 4,col (4) se_O,0.08,0.08002385728745565,3,0.08,OK
+Table 4,col (4) p b_T=b_O,0.753,0.7530253190775762,3,0.753,OK
+Table 4,col (4) p joint,0.001,0.0006809213171458014,3,0.001,OK
+Table 4,col (4) N,20919.0,20919.0,0,20919.0,OK
+Table 4,col (4) R2,0.798,0.798321633624963,3,0.798,OK
+Table 4,col (4) adj R2,0.792,0.7920281948319928,3,0.792,OK
+Table 4,col (5) b_T,0.076,0.07622632500518661,3,0.076,OK
+Table 4,col (5) se_T,0.135,0.135366583330533,3,0.135,OK
+Table 4,col (5) b_O,0.28,0.2797582001447936,3,0.28,OK
+Table 4,col (5) se_O,0.079,0.07908641914483973,3,0.079,OK
+Table 4,col (5) p b_T=b_O,0.154,0.15367952308288385,3,0.154,OK
+Table 4,col (5) p joint,0.002,0.0018998258812045873,3,0.002,OK
+Table 4,col (5) N,20919.0,20919.0,0,20919.0,OK
+Table 4,col (5) R2,0.881,0.88129035966781,3,0.881,OK
+Table 4,col (5) adj R2,0.876,0.8759036353588829,3,0.876,OK
+Sec 5.1,opponent effect %,35.0,35.45790267183728,0,35.0,OK
+Sec 5.1,teammate effect %,51.0,51.00982316435441,0,51.0,OK
+Sec 5.1,opponent 95% CI low,0.147,0.14664396438813557,3,0.147,OK
+Sec 5.1,opponent 95% CI high,0.46,0.46033748495496174,3,0.46,OK
+Sec 5.1,opponent CI low %,16.0,15.794162117642019,0,16.0,OK
+Sec 5.1,opponent CI high %,58.0,58.46086763520331,0,58.0,OK
+Sec 5.1,teammate 95% CI low,-0.28,-0.27736120437248146,2,-0.28,OK
+Sec 5.1,teammate 95% CI high,1.1,1.1017106099314438,2,1.1,OK
+Sec 5.2,difference b_T - b_O (main),0.109,0.109,3,0.109,OK
+Sec 5.2,SE of difference (main),0.345,0.345,3,0.345,OK
+Table 5,prev b_T,0.464,0.46436105460317084,3,0.464,OK
+Table 5,prev se_T,0.34,0.34009015666204356,3,0.34,OK
+Table 5,prev b_O,0.039,0.03867176223254682,3,0.039,OK
+Table 5,prev se_O,0.102,0.10158586442146729,3,0.102,OK
+Table 5,prev p b_T=b_O,0.198,0.19801487141617458,3,0.198,OK
+Table 5,prev p joint,0.393,0.3931284279632189,3,0.393,OK
+Table 5,prev N,20913.0,20913.0,0,20913.0,OK
+Table 5,prev R2,0.758,0.7583184993569347,3,0.758,OK
+Table 5,prev adj R2,0.751,0.7507745183959869,3,0.751,OK
+Table 5,game b_T,0.412,0.4121747027794811,3,0.412,OK
+Table 5,game se_T,0.352,0.3518040342612054,3,0.352,OK
+Table 5,game b_O,0.303,0.30349072467154864,3,0.303,OK
+Table 5,game se_O,0.08,0.08002385728745565,3,0.08,OK
+Table 5,game p b_T=b_O,0.753,0.7530253190775762,3,0.753,OK
+Table 5,game p joint,0.001,0.0006809213171458014,3,0.001,OK
+Table 5,game N,20919.0,20919.0,0,20919.0,OK
+Table 5,game R2,0.798,0.798321633624963,3,0.798,OK
+Table 5,game adj R2,0.792,0.7920281948319928,3,0.792,OK
+Table 5,next b_T,0.463,0.462881288703239,3,0.463,OK
+Table 5,next se_T,0.353,0.3532245744681127,3,0.353,OK
+Table 5,next b_O,0.361,0.36131568249905965,3,0.361,OK
+Table 5,next se_O,0.093,0.09270148579421006,3,0.093,OK
+Table 5,next p b_T=b_O,0.766,0.7664971981292684,3,0.766,OK
+Table 5,next p joint,0.0,0.0004733360606816663,3,0.0,OK
+Table 5,next N,20944.0,20944.0,0,20944.0,OK
+Table 5,next R2,0.781,0.7811572695151525,3,0.781,OK
+Table 5,next adj R2,0.774,0.7743143931187629,3,0.774,OK
+Table 5,perf b_T,0.455,0.45478489447105364,3,0.455,OK
+Table 5,perf se_T,0.341,0.3405125932379023,3,0.341,OK
+Table 5,perf b_O,0.294,0.29367989483609513,3,0.294,OK
+Table 5,perf se_O,0.079,0.07881344432085166,3,0.079,OK
+Table 5,perf p b_T=b_O,0.629,0.6292799321360512,3,0.629,OK
+Table 5,perf p joint,0.001,0.0008071633352551084,3,0.001,OK
+Table 5,perf N,20888.0,20888.0,0,20888.0,OK
+Table 5,perf R2,0.808,0.8079604243958334,3,0.808,OK
+Table 5,perf adj R2,0.802,0.8019390373472137,3,0.802,OK
+Sec 5.3,% per minute,1.3,1.2908162094798392,1,1.3,OK
+Sec 5.3,% per point,0.9,0.8823805139947849,1,0.9,OK
+Table 6,day before teammates p,0.17,0.173198519009663,2,0.17,OK
+Table 6,day before opponents p,0.7,0.7037229028364691,2,0.7,OK
+Table 6,fake game T b,0.016,0.01640579148246189,3,0.016,OK
+Table 6,fake game T se,0.091,0.09100170652033239,3,0.091,OK
+Table 6,fake game T p,0.86,0.8570645424970313,2,0.86,OK
+Table 6,fake game O b,0.01,0.010114982019470326,3,0.01,OK
+Table 6,fake game O se,0.103,0.10305376970117727,3,0.103,OK
+Table 6,fake game O p,0.92,0.921882210167611,2,0.92,OK
+Table 6,200 draws T mean,0.007,0.006599467291666042,3,0.007,OK
+Table 6,200 draws T SD,0.091,0.09100146839565511,3,0.091,OK
+Table 6,200 draws T min,-0.25,-0.24665929559372843,2,-0.25,OK
+Table 6,200 draws T max,0.23,0.23286017300389403,2,0.23,OK
+Table 6,200 draws T % p<0.10,11.5,11.5,1,11.5,OK
+Table 6,200 draws T % p<0.05,5.0,5.0,1,5.0,OK
+Table 6,200 draws T draws >= actual,0.0,0.0,0,0.0,OK
+Table 6,200 draws O mean,0.006,0.006329271885618464,3,0.006,OK
+Table 6,200 draws O SD,0.096,0.09589910820321898,3,0.096,OK
+Table 6,200 draws O min,-0.24,-0.23896263525874192,2,-0.24,OK
+Table 6,200 draws O max,0.24,0.2426020044603008,2,0.24,OK
+Table 6,200 draws O % p<0.10,10.5,10.5,1,10.5,OK
+Table 6,200 draws O % p<0.05,5.0,5.0,1,5.0,OK
+Table 6,200 draws O draws >= actual,0.0,0.0,0,0.0,OK
+Sec 5.4,rows after dropping Fever games,17727.0,17727.0,0,17727.0,OK
+Sec 5.4,Fever dates used,97.0,97.0,0,97.0,OK
+Table 8,row 0 b_T,0.412,0.4121747027794811,3,0.412,OK
+Table 8,row 0 se_T,0.352,0.3518040342612054,3,0.352,OK
+Table 8,row 0 p_T,0.242,0.2423315445881331,3,0.242,OK
+Table 8,row 0 b_O,0.303,0.30349072467154864,3,0.303,OK
+Table 8,row 0 se_O,0.08,0.08002385728745565,3,0.08,OK
+Table 8,row 0 p_O,0.0,0.00018196791099045484,3,0.0,OK
+Table 8,row 0 N,20919.0,20919.0,0,20919.0,OK
+Table 8,row 1 b_T,834.092,834.0916018929424,3,834.092,OK
+Table 8,row 1 se_T,664.385,664.3847093127282,3,664.385,OK
+Table 8,row 1 p_T,0.21,0.21034575861482385,3,0.21,OK
+Table 8,row 1 b_O,391.285,391.2852489633272,3,391.285,OK
+Table 8,row 1 se_O,111.461,111.46135158027523,3,111.461,OK
+Table 8,row 1 p_O,0.001,0.0005194543762914172,3,0.001,OK
+Table 8,row 1 N,20919.0,20919.0,0,20919.0,OK
+Table 8,row 2 b_T,0.494,0.4937680576511033,3,0.494,OK
+Table 8,row 2 se_T,0.349,0.34906198344599976,3,0.349,OK
+Table 8,row 2 p_T,0.158,0.15828619301277103,3,0.158,OK
+Table 8,row 2 b_O,0.304,0.30373498272256694,3,0.304,OK
+Table 8,row 2 se_O,0.086,0.08594479293441006,3,0.086,OK
+Table 8,row 2 p_O,0.0,0.0004770363840178593,3,0.0,OK
+Table 8,row 2 N,19222.0,19222.0,0,19222.0,OK
+Table 8,row 3 b_T,0.359,0.3592529255080428,3,0.359,OK
+Table 8,row 3 se_T,0.347,0.3471967295747905,3,0.347,OK
+Table 8,row 3 p_T,0.302,0.3016779053900964,3,0.302,OK
+Table 8,row 3 b_O,0.284,0.28367237870688294,3,0.284,OK
+Table 8,row 3 se_O,0.086,0.08601782266180893,3,0.086,OK
+Table 8,row 3 p_O,0.001,0.001098383003690806,3,0.001,OK
+Table 8,row 3 N,19334.0,19334.0,0,19334.0,OK
+Table 8,row 4 b_T,0.471,0.47081347601397044,3,0.471,OK
+Table 8,row 4 se_T,0.369,0.3694683206929488,3,0.369,OK
+Table 8,row 4 p_T,0.205,0.2046533450569492,3,0.205,OK
+Table 8,row 4 b_O,0.307,0.3067787148614917,3,0.307,OK
+Table 8,row 4 se_O,0.08,0.07967695521257002,3,0.08,OK
+Table 8,row 4 p_O,0.0,0.00017834448373754697,3,0.0,OK
+Table 8,row 4 N,10379.0,10379.0,0,10379.0,OK
+Table 8,row 5 b_T,0.162,0.16190491692197548,3,0.162,OK
+Table 8,row 5 se_T,0.186,0.18622043123411866,3,0.186,OK
+Table 8,row 5 p_T,0.385,0.38534313153475774,3,0.385,OK
+Table 8,row 5 b_O,0.24,0.24000069043999747,3,0.24,OK
+Table 8,row 5 se_O,0.136,0.13640279759007648,3,0.136,OK
+Table 8,row 5 p_O,0.08,0.0795618198846344,3,0.08,OK
+Table 8,row 5 N,20919.0,20919.0,0,20919.0,OK
+Sec 5.5,share of back-to-back rows %,8.1,8.115083158095967,1,8.1,OK
+Sec 4,Fever players (teammate clusters),33.0,33.0,0,33.0,OK
+Sec 4,players who moved to/from Fever,24.0,24.0,0,24.0,OK
+Sec 4,E1 comparison rows,7191.0,7191.0,0,7191.0,OK
+Sec 4,player clusters,292.0,292.0,0,292.0,OK
+Sec 4,date clusters,343.0,343.0,0,343.0,OK
+Sec 4,teammate SE if clustered by game,0.09,0.08631012471836444,2,0.09,OK
+Table 4 note,singletons dropped,5.0,5.0,0,5.0,OK

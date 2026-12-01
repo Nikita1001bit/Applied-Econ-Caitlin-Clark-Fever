@@ -1,0 +1,6 @@
+,difference,SE of difference,p (by hand),p (pyfixest Wald)
+(1) OLS,-0.105,0.499,0.834,0.834
+(2) Controls,-0.108,0.364,0.766,0.766
+(3) Player FE,0.142,0.343,0.68,0.68
+(4) Player + date FE [MAIN],0.109,0.345,0.753,0.753
+(5) Player x season + date FE,-0.204,0.143,0.154,0.154
