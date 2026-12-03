@@ -3,7 +3,7 @@
 
 Avishkar Rawal · Nikita Jadhav. Applied Econometrics (EC4102), Monsoon Semester 2026–27.
 
-## What this project asks
+## What this project asks?
 
 Does Caitlin Clark playing in a WNBA game make people look up the *other* players in that game more? We measure attention with daily English Wikipedia pageviews for each player and compare games Clark played with the 44 Indiana Fever games she missed (mostly through injury in 2025).
 
