@@ -23,6 +23,7 @@ Does Caitlin Clark playing in a WNBA game make people look up the *other* player
 | `fig2_causal_diagram.png` | The causal diagram (Figure 2). It is a drawn diagram, not computed from data; the notebook displays it. |
 | `notebook_outputs/` | Every table as a CSV, every figure (Figures 1–6) as a PNG, and `verification.csv` (paper vs notebook check). |
 | `data_build/` | The script that creates the dataset from the original sources (see *How the dataset was built*). |
+| `trade_check.ipynb` | A check added after the paper: does the result hold once players who changed teams are accounted for? Its table is `notebook_outputs/table9_trade_check.csv`. |
 | `clark_final_paper.pdf` | The final paper. |
 | `requirements.txt` | Python packages (with tested versions) for the notebook and the data build. |
 | `.gitignore` | Keeps caches, checkpoints and temporary files out of Git. |
@@ -57,6 +58,20 @@ Does Caitlin Clark playing in a WNBA game make people look up the *other* player
 | 8 | Other numbers quoted in the text | Sections 4–5 |
 | 9 | **Verification:** 247 numbers from the paper compared with the notebook; all match | All |
 | A | Permutation test (used in the slides, not in the paper) | Slides |
+
+## Trade check (added after the paper)
+
+`trade_check.ipynb` asks whether players who changed teams drive the result. `teammate` and `opponent` already follow the team a player played for in each game, but the player fixed effect keeps one level of popularity across teams, and the player-by-season model only lets it change between seasons. 124 of the 292 players played for more than one team in 2024–2026, and 55 changed team in the middle of a season (10 of them into or out of the Fever).
+
+| Check | Opponents | Teammates |
+|---|---|---|
+| Main specification (4) | 0.303*** (0.080) | 0.412 (0.352) |
+| Player × team fixed effects | 0.307*** (0.081) | 0.666 (0.440) |
+| Player × team × season fixed effects | 0.283*** (0.078) | 0.159 (0.132) |
+| Drop mid-season movers | 0.299*** (0.081) | 0.557 (0.378) |
+| Drop everyone who changed team | 0.216** (0.094) | 0.265* (0.142) |
+
+Two-way clustered standard errors in parentheses. The opponent effect holds once team changes are accounted for. The last row keeps only players who never moved, fewer than half the rows, so its smaller estimate partly reflects who those players are. The teammate estimate stays imprecise. It runs in under a minute with the same packages as the main notebook.
 
 ## How the dataset was built (optional step)
 
